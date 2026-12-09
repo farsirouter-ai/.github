@@ -1,6 +1,6 @@
 # FarsiRouter
 
-[FarsiRouter](https://farsirouter.ir) is a platform that gives Persian-speaking users the APIs of hundreds of AI models, many of them below the provider's official price, with payment in Iranian Toman.
+[FarsiRouter](https://farsirouter.ir) is a platform that gives Persian-speaking users the APIs of hundreds of AI models, many of them below the provider's official price, with payment in Toman.
 
 One API key reaches text, image and embedding models from OpenAI, Anthropic, Google, DeepSeek and other providers through an OpenAI-compatible API and an Anthropic-compatible API. Tools and SDKs built for either one work after changing the base URL.
 
