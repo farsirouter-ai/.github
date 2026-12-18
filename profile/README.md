@@ -34,6 +34,7 @@ print(r.choices[0].message.content)
 | --- | --- |
 | [farsirouter-skills](https://github.com/farsirouter-ai/farsirouter-skills) | Agent skills and a Claude Code plugin: connect a tool, write code against the API, migrate a project |
 | [farsirouter-mcp](https://github.com/farsirouter-ai/farsirouter-mcp) | The hosted MCP server: model search, live prices, cost estimates and docs inside your AI tool |
+| [opencode-farsirouter](https://github.com/farsirouter-ai/opencode-farsirouter) | An OpenCode plugin: one-command install on Windows, macOS and Linux, and the model list updates by itself |
 | [farsirouter-cli](https://github.com/FarsiRouter/farsirouter-cli) | A terminal coding agent set up for FarsiRouter with one command |
 
 ## Use it from your AI tool
@@ -45,6 +46,9 @@ claude mcp add --transport http farsirouter https://farsirouter.ir/mcp
 # Skills and MCP server together (Claude Code plugin)
 claude plugin marketplace add farsirouter-ai/farsirouter-skills
 claude plugin install farsirouter@farsirouter
+
+# OpenCode plugin (macOS and Linux; the Windows command is in the repository)
+curl -fsSL https://raw.githubusercontent.com/farsirouter-ai/opencode-farsirouter/main/install.sh | sh
 
 # Terminal agent
 curl -fsSL https://farsirouter.ir/install | bash
